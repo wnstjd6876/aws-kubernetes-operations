@@ -1,0 +1,32 @@
+#Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf 
+override.tf.json
+
+#AWS credentials
+.aws/
+*.pem
+*.key
+
+# Environment variables and secrets
+.env 
+.env.*
+!.env.example 
+
+# macOS 
+.DS_Store
+
+#Editor
+.vscode/
+.idea/
+
+#Python
+__pycache__/
+*.pyc 
+.venv/
+venv/
